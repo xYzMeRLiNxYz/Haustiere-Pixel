@@ -1,4 +1,4 @@
-# Haustiere Pixel 1.0.0
+# Haustiere Pixel 1.1.0
 
 Behält Gesundheitstermine und Futtervorrat deiner Tiere im Blick. Läuft komplett lokal und braucht keine Zusatzpakete.
 
@@ -20,3 +20,6 @@ Behält Gesundheitstermine und Futtervorrat deiner Tiere im Blick. Läuft komple
 ## Für Automationen
 `event.haustier_<name>_meldung` mit `termin_bald`, `termin_faellig`, `termin_ueberfaellig` (danach jede Woche) und `futter_knapp`.
 Bei Terminen stehen `tier`, `termin`, `faellig`, `tage` und `knopf` (der Knopf zum Abhaken) dabei, beim Futter `tier`, `futter`, `reicht_tage` und `auf_liste`.
+
+## Fehlersuche
+Bei der Integration unter ⋮ „Diagnose herunterladen“. Drin stehen Einstellungen und Stand, aber keine Namen.
