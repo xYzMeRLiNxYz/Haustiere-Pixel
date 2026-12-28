@@ -1,0 +1,18 @@
+{
+  "domain": "haustiere_pixel",
+  "name": "Haustiere Pixel",
+  "after_dependencies": [
+    "todo"
+  ],
+  "codeowners": [
+    "@xYzMeRLiNxYz"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/xYzMeRLiNxYz/Haustiere-Pixel",
+  "integration_type": "hub",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/xYzMeRLiNxYz/Haustiere-Pixel/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

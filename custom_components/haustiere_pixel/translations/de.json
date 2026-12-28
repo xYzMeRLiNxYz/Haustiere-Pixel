@@ -1,0 +1,234 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Haustiere Pixel",
+        "description": "Tiere und Termine kommen danach über „Tier hinzufügen“ und „Termin hinzufügen“.",
+        "data": {
+          "einkaufsliste": "Einkaufsliste",
+          "melden_ab": "Melden ab"
+        },
+        "data_description": {
+          "einkaufsliste": "Freiwillig. Dort landet das Futter, wenn es knapp wird.",
+          "melden_ab": "Vor dieser Uhrzeit und nach 21 Uhr bleibt es ruhig."
+        }
+      },
+      "reconfigure": {
+        "title": "Allgemeines",
+        "data": {
+          "einkaufsliste": "Einkaufsliste",
+          "melden_ab": "Melden ab"
+        },
+        "data_description": {
+          "einkaufsliste": "Freiwillig. Dort landet das Futter, wenn es knapp wird.",
+          "melden_ab": "Vor dieser Uhrzeit und nach 21 Uhr bleibt es ruhig."
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Gespeichert.",
+      "single_instance_allowed": "Haustiere Pixel ist schon eingerichtet. Tiere kommen dort über „Tier hinzufügen“ dazu."
+    }
+  },
+  "config_subentries": {
+    "tier": {
+      "entry_type": "Tier",
+      "initiate_flow": {
+        "user": "Tier hinzufügen",
+        "reconfigure": "Tier ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Tier hinzufügen",
+          "data": {
+            "name": "Name",
+            "art": "Art",
+            "fuetterung": "Letzte Fütterung",
+            "futter": "Futter",
+            "einheit": "Gemessen in",
+            "packung": "Eine Packung enthält",
+            "tagesmenge": "Menge pro Tag",
+            "vorrat": "Vorrat jetzt",
+            "knapp_tage": "Auf die Liste, wenn es nur noch reicht für"
+          },
+          "data_description": {
+            "fuetterung": "Freiwillig: ein Helfer oder Knopf mit der Uhrzeit der letzten Fütterung. Je Tag mit Fütterung geht eine Tagesmenge vom Vorrat ab.",
+            "futter": "So steht es später auf der Einkaufsliste. Futter, Packung und Tagesmenge bitte zusammen ausfüllen oder alle leer lassen.",
+            "vorrat": "Was noch da ist, ohne das Futter von heute, falls es schon im Napf war."
+          }
+        },
+        "reconfigure": {
+          "title": "Tier ändern",
+          "data": {
+            "name": "Name",
+            "art": "Art",
+            "fuetterung": "Letzte Fütterung",
+            "futter": "Futter",
+            "einheit": "Gemessen in",
+            "packung": "Eine Packung enthält",
+            "tagesmenge": "Menge pro Tag",
+            "vorrat": "Vorrat jetzt",
+            "knapp_tage": "Auf die Liste, wenn es nur noch reicht für"
+          },
+          "data_description": {
+            "fuetterung": "Freiwillig: ein Helfer oder Knopf mit der Uhrzeit der letzten Fütterung. Je Tag mit Fütterung geht eine Tagesmenge vom Vorrat ab.",
+            "futter": "So steht es später auf der Einkaufsliste. Futter, Packung und Tagesmenge bitte zusammen ausfüllen oder alle leer lassen.",
+            "vorrat": "Was noch da ist, ohne das Futter von heute, falls es schon im Napf war."
+          }
+        }
+      },
+      "error": {
+        "name": "Bitte etwas eintragen.",
+        "futter_fehlt": "Futter, Packung und Tagesmenge bitte alle drei ausfüllen oder alle leer lassen.",
+        "zukunft": "Das liegt in der Zukunft."
+      },
+      "abort": {
+        "reconfigure_successful": "Gespeichert."
+      }
+    },
+    "termin": {
+      "entry_type": "Termin",
+      "initiate_flow": {
+        "user": "Termin hinzufügen",
+        "reconfigure": "Termin ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Termin hinzufügen",
+          "data": {
+            "tier": "Für wen?",
+            "was": "Was?",
+            "abstand": "Wiederholen nach",
+            "zeitraum": "Zeitraum",
+            "zuletzt": "Zuletzt gemacht am",
+            "faellig": "Nächster Termin, falls er schon feststeht",
+            "vorher_tage": "Vorher Bescheid sagen"
+          },
+          "data_description": {
+            "was": "Aussuchen oder etwas Eigenes eintippen.",
+            "abstand": "Bitte nach Impfpass, Packungsbeilage oder Tierarzt, hier ist nichts vorgegeben.",
+            "zuletzt": "Daraus wird der nächste Termin berechnet.",
+            "faellig": "Zum Beispiel das „gültig bis“ im Impfpass. Gilt, bis du den Termin abhakst."
+          }
+        },
+        "reconfigure": {
+          "title": "Termin ändern",
+          "data": {
+            "tier": "Für wen?",
+            "was": "Was?",
+            "abstand": "Wiederholen nach",
+            "zeitraum": "Zeitraum",
+            "zuletzt": "Zuletzt gemacht am",
+            "faellig": "Nächster Termin, falls er schon feststeht",
+            "vorher_tage": "Vorher Bescheid sagen"
+          },
+          "data_description": {
+            "was": "Aussuchen oder etwas Eigenes eintippen.",
+            "abstand": "Bitte nach Impfpass, Packungsbeilage oder Tierarzt, hier ist nichts vorgegeben.",
+            "zuletzt": "Daraus wird der nächste Termin berechnet.",
+            "faellig": "Zum Beispiel das „gültig bis“ im Impfpass. Gilt, bis du den Termin abhakst."
+          }
+        }
+      },
+      "error": {
+        "name": "Bitte etwas eintragen.",
+        "futter_fehlt": "Futter, Packung und Tagesmenge bitte alle drei ausfüllen oder alle leer lassen.",
+        "zukunft": "Das liegt in der Zukunft."
+      },
+      "abort": {
+        "reconfigure_successful": "Gespeichert.",
+        "kein_tier": "Leg zuerst ein Tier an, danach kommen die Termine."
+      }
+    }
+  },
+  "selector": {
+    "art": {
+      "options": {
+        "hund": "Hund",
+        "katze": "Katze",
+        "sonstiges": "Sonstiges"
+      }
+    },
+    "einheit": {
+      "options": {
+        "g": "Gramm",
+        "stueck": "Stück (Dosen, Beutel)"
+      }
+    },
+    "was": {
+      "options": {
+        "impfung": "Impfung",
+        "wurmkur": "Wurmkur",
+        "zeckenschutz": "Zeckenschutz",
+        "tierarzt": "Tierarzt"
+      }
+    },
+    "zeitraum": {
+      "options": {
+        "tage": "Tage",
+        "wochen": "Wochen",
+        "monate": "Monate",
+        "jahre": "Jahre"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "gut": "Alles gut",
+          "bald": "Bald etwas zu tun",
+          "faellig": "Etwas ist fällig"
+        }
+      },
+      "futter_reicht": {
+        "name": "Futter reicht noch"
+      },
+      "gefuettert": {
+        "name": "Zuletzt gefüttert"
+      },
+      "faellig": {
+        "name": "{termin} fällig"
+      }
+    },
+    "button": {
+      "packung": {
+        "name": "Neue Packung"
+      },
+      "erledigt": {
+        "name": "{termin} erledigt"
+      }
+    },
+    "number": {
+      "vorrat": {
+        "name": "Futtervorrat"
+      }
+    },
+    "date": {
+      "zuletzt": {
+        "name": "{termin} zuletzt"
+      }
+    },
+    "event": {
+      "meldung": {
+        "name": "Meldung",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "termin_bald": "Termin bald",
+              "termin_faellig": "Termin heute",
+              "termin_ueberfaellig": "Termin überfällig",
+              "futter_knapp": "Futter wird knapp"
+            }
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "zukunft": {
+      "message": "Das Datum liegt in der Zukunft."
+    }
+  }
+}
