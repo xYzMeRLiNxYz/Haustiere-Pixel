@@ -20,3 +20,6 @@ Behält Gesundheitstermine und Futtervorrat deiner Tiere im Blick. Läuft komple
 ## Für Automationen
 `event.haustier_<name>_meldung` mit `termin_bald`, `termin_faellig`, `termin_ueberfaellig` (danach jede Woche) und `futter_knapp`.
 Bei Terminen stehen `tier`, `termin`, `faellig`, `tage` und `knopf` (der Knopf zum Abhaken) dabei, beim Futter `tier`, `futter`, `reicht_tage` und `auf_liste`.
+
+## Lizenz
+MIT, siehe `LICENSE`.
